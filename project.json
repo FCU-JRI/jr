@@ -1,0 +1,19 @@
+{
+  "id": "jr",
+  "name": "JRI 組織協作工具平台",
+  "kind": "annual",
+  "template": "blank",
+  "createdAt": "2026-12-08T01:29:47.484Z",
+  "gates": [
+    "proposal",
+    "mdr",
+    "pdr",
+    "cdr",
+    "trr",
+    "frr",
+    "anomaly",
+    "closeout"
+  ],
+  "manual": {},
+  "signoffs": []
+}
