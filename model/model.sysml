@@ -4,4 +4,11 @@ package Project {
     private import ISQ::*;
     private import SI::*;
     private import JRI::*;
+
+    package Stakeholders {
+        part <'STK-001'> '營運長' : Stakeholder {
+            doc /* 負責維持團隊後勤與維運 */
+            :>> role = "團隊效率與績效";
+        }
+    }
 }
